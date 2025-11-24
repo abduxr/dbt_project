@@ -1,0 +1,14 @@
+dox_dbt:
+  outputs:
+    dev:
+      account: XQYESAE-YW01009
+      database: raw
+      password: Abdul4848484848!
+      role: ACCOUNTADMIN
+      schema: jaffle_shop
+      threads: 4
+      type: snowflake
+      user: abduxr
+      warehouse: COMPUTE_WH
+  target: dev 
+  
